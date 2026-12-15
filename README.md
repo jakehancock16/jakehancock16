@@ -2,7 +2,7 @@
 
 <h2>IT and Networking Portfolio:</h2>
 
-- <b>Active Directory Home Lab(Virtual Machines)</b>
+- <b>[Active Directory Home Lab(Virtual Machines)](https://github.com/jakehancock16/Active-Directory-Home-Lab-Virtual-Machines-/tree/main)</b>
 
 
 <h2> Certifications</h2>
